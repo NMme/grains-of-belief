@@ -1,3 +1,5 @@
+> **Moved:** this exhibition now lives in [NMme/NMme.github.io](https://github.com/NMme/NMme.github.io). This repo is archived.
+
 # Grains of Belief
 
 An exhibition in six rooms for training an intuition for Bayesian probability.
