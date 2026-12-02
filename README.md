@@ -4,6 +4,8 @@ An exhibition in six rooms for training an intuition for Bayesian probability.
 Belief is a cloud of grains: evidence never moves a grain, it only makes some brighter
 and lets others fade. Guess first, then watch.
 
+**Visit:** https://nmme.github.io/grains-of-belief/
+
 | Room | Idea |
 |---|---|
 | I · Before | the prior: what you believe before any clue |
